@@ -44,26 +44,24 @@ The number of your chosen topic: `#`
 
 Describe the purpose of your survey:
 ```
-write your answer here...
+The purpose of this study is to identify the main causes of high turnover among entry-level and junior employees. The findings will help develop strategies to improve working conditions and retention to increase employee satisfaction and reduce voluntary resignations.
 ```
 
 Describe your target population, sampling frame, sampling units, and observational units:
 ```
-write your answer here...
+Target Population: All current entry- and lower-level employees of the company, as well as those who voluntarily left these positions within the past 12 months.
+Sample Population: A list of all current employees in entry/lower positions (from HR records) combined with contact information for employees who have voluntarily left the company in the past year.
+Sampling Units: Individual employees selected from HR data (both current and former employees).
+Unit of Observation: Each employee who completed the survey. 
 ```
 
 Your 5-10 question survey:
 ```
-1. write your question here...
-2. write your question here...
-3. write your question here...
-4. write your question here...
-5. write your question here...
-6. write your question here... (optional)
-7. write your question here... (optional)
-8. write your question here... (optional)
-9. write your question here... (optional)
-10. write your question here... (optional)
+How satisfied were/are you with your overall experience at the company? (Scale: Very satisfied - Very dissatisfied)
+How clear were the expectations and responsibilities of your role?  (Scale: Very clear – Very unclear)
+Do you feel you have enough opportunities for professional development and career growth within the company?(Scale: Strongly agree - Strongly disagree)
+How would you rate your overall compensation (base pay, benefits, and incentives) compared to your workload? (Scale: Excellent - Poor)
+How often do you experience work-related stress that affects your well-being? (Scale: Very often - Never)
 ```
 
 ## Part B - Survey Evaluation:
@@ -71,7 +69,19 @@ Your 5-10 question survey:
 Identify and describe survey features:
 
 ```
-write your answer here
+Sample type: Cross-sectional probability sample.
+Sample size: Approximately 50,000 sampled units, with about 24,000 completed questionnaires.
+Target population: All persons aged 15 and older living in the ten Canadian provinces, excluding full-time residents of institutions.
+Sampling frame: Combined landline and mobile phone numbers linked to Statistics Canada's housing data cover households in the provinces.
+Survey mode(s): Computer-assisted telephone interviewing and electronic questionnaire.
+Timeline: Conducted from September 4 to December 28, 2018,
+Response rate: Overall response rate of 41.9%.
+Weights: Person-level weights (WGHT_PER) and bootstrap weights adjust for probability of selection, non-response, and volunteer sub-sampling.
+Data processing: Automated and manual error detection using SSPE utilities with CATI edits, consistency checks, and flow validation.
+Cleaning, imputation, etc: In nine steps, imputation was performed using donor and mean values ​​to fill in missing data, and associated tax records supplemented the income variables.
+Sources of error: Sampling error (addressed by bootstrap variance estimation) and non-sampling errors including coverage, non-response, response, and processing errors.
+Limitations, known biases, etc: Excludes households without telephones, potential non-response bias, and small residual coverage errors.
+Link to documentation and any additional sources used: https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&Id=796234
 ```
 
 ## Rubric
